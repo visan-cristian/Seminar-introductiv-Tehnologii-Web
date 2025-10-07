@@ -1,7 +1,7 @@
 {
   "name": "nodejs-sandbox",
   "version": "1.0.0",
-  "description": "",
+  "description": "This is a Node.js project.",
   "main": "index.js",
   "scripts": {
     "start": "node --watch index.js"
@@ -9,6 +9,7 @@
   "keywords": [],
   "author": "Ives van Hoorne",
   "license": "MIT",
-  "devDependencies": {},
-  "dependencies": {}
+  "dependencies": {
+    "express": "^5.1.0"
+  }
 }
